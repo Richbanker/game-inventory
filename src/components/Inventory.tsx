@@ -19,7 +19,7 @@ export const Inventory: React.FC = () => {
       <div className="max-w-7xl mx-auto space-y-8 relative z-10">
         <header className="text-center space-y-8">
           <div className="relative">
-            <h1 className="header-title text-6xl md:text-7xl font-black tracking-tight mb-8">
+            <h1 className="header-title break-words text-4xl sm:text-6xl md:text-7xl font-black tracking-tight mb-8">
               Инвентарь
             </h1>
             <div className="flex justify-center space-x-3 mb-6">
