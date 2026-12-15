@@ -1,5 +1,7 @@
 # 🎮 Инвентарь - Современная система управления
 
+[**Открыть демо Game Inventory**](https://richbanker.github.io/game-inventory/)
+
 
 [![Просмотры README](https://vbr.nathanchung.dev/badge?page_id=Richbanker.game-inventory&text=README_Views)](https://github.com/Richbanker/game-inventory)
 
