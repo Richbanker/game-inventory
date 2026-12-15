@@ -1,4 +1,5 @@
 import React from 'react'
+import { getItemImageUrl } from '../utils/itemImageUrl'
 import { InventoryItem } from '../types/item'
 
 interface InventoryCardProps {
@@ -15,7 +16,7 @@ export const InventoryCard: React.FC<InventoryCardProps> = React.memo(({ item, o
         <div className="flex justify-center md:justify-start">
           <div className="item-image flex items-center justify-center">
             <img 
-              src={item.image} 
+              src={getItemImageUrl(item.image)} 
               alt={item.title} 
               className="w-full h-full object-contain"
               onError={(e) => {

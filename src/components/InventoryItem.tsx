@@ -1,4 +1,5 @@
 import React from 'react'
+import { getItemImageUrl } from '../utils/itemImageUrl'
 import { InventoryItem as ItemType } from '../types/item'
 
 interface InventoryItemProps {
@@ -12,7 +13,7 @@ export const InventoryItem: React.FC<InventoryItemProps> = React.memo(({ item, o
   return (
     <div className="flex items-center gap-6 p-6 border-b border-[#2a2a2a] bg-[#141414]">
       <div className="w-14 h-14 rounded-lg bg-[#111] border border-[#2a2a2a] flex items-center justify-center overflow-hidden">
-        <img src={item.image} alt={item.title} className="w-12 h-12 object-contain" />
+        <img src={getItemImageUrl(item.image)} alt={item.title} className="w-12 h-12 object-contain" />
       </div>
       <div className="flex-1 min-w-0">
         <div className="text-white text-lg font-semibold truncate">{item.title}</div>
